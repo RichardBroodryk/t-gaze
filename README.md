@@ -1,4 +1,4 @@
-# T-GAZ (placeholder name) — Travel Golf Adventure Zone
+# T-GAZEE — Travel Golf Adventure Zone
 
 Every Golf Journey starts here... Course-by-course golf travel guides.
 Sister site of T-RAZ (rugby) and T-CAZ (cricket). Next.js static export, deployed on Vercel from `main`.

@@ -17,8 +17,11 @@ export default function HomePage() {
     <>
       <section className="hero">
         <div className="container">
-          <span className="eyebrow">{site.name} · {site.longName}</span>
-          <h1>{site.tagline}</h1>
+          <h1 className="hero-logo">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/brand/tgaze-logo.webp" alt={`${site.name}: ${site.longName}`} width={520} height={316} />
+          </h1>
+          <p className="tagline">{site.tagline}</p>
           <p className="lead">
             Free travel guides to the world&apos;s great golf courses you can
             actually play: how to get a tee time, rough green fees, the nearest

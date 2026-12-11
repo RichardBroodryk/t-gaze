@@ -4,7 +4,7 @@ import type { Photo } from "@/data/types";
 export function heroStyle(photo?: Photo): React.CSSProperties | undefined {
   if (!photo) return undefined;
   return {
-    backgroundImage: `linear-gradient(90deg, rgba(6,41,26,0.9) 0%, rgba(6,41,26,0.66) 50%, rgba(6,41,26,0.25) 100%), url(${photo.src})`,
+    backgroundImage: `linear-gradient(90deg, rgba(4,26,72,0.9) 0%, rgba(4,26,72,0.66) 50%, rgba(4,26,72,0.25) 100%), url(${photo.src})`,
     backgroundSize: "cover",
     backgroundPosition: photo.position ?? "center",
   };

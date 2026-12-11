@@ -1,7 +1,7 @@
 {
-  "name": "t-gaz",
+  "name": "t-gaze",
   "version": "1.0.0",
-  "description": "T-GAZ \u2014 Travel Golf Adventure Zone. Every Golf Journey starts here...",
+  "description": "T-GAZE \u2014 Travel Golf Adventure Zone. Every Golf Journey starts here...",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

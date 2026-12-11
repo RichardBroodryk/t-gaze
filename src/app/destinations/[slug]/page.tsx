@@ -32,7 +32,7 @@ export default async function RegionPage({ params }: { params: Promise<Params> }
   const hero = list.find((c) => c.photo)?.photo;
   return (
     <>
-      <section className="hero compact" style={hero ? { backgroundImage: `linear-gradient(90deg, rgba(8,38,28,0.92) 0%, rgba(8,38,28,0.7) 55%, rgba(8,38,28,0.35) 100%), url(${hero.src})`, backgroundSize: "cover", backgroundPosition: hero.position ?? "center" } : undefined}>
+      <section className="hero compact" style={hero ? { backgroundImage: `linear-gradient(90deg, rgba(4,26,72,0.92) 0%, rgba(4,26,72,0.7) 55%, rgba(4,26,72,0.35) 100%), url(${hero.src})`, backgroundSize: "cover", backgroundPosition: hero.position ?? "center" } : undefined}>
         <div className="container">
           <div className="breadcrumb"><Link href="/destinations/">Destinations</Link> › {r.name}</div>
           <h1><Flags codes={r.flags} size={28} /> Golf in {r.name}</h1>
