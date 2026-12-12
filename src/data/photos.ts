@@ -79,4 +79,15 @@ export const coursePhotos: Record<string, Photo> = {
     license: { name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" },
     modified: "resized",
   },
+  "pearl-valley": {
+    src: "/photos/pearl-valley.webp",
+    alt: "Pearl Valley's fairways and lake with the Drakenstein mountains behind",
+    credit: supplied,
+  },
+  "gary-player-country-club": {
+    src: "/photos/gary-player-country-club.webp",
+    alt: "A green by the water at Sun City, with the Cascades hotel and the bushveld hills behind",
+    credit: supplied,
+    position: "center 45%",
+  },
 };
