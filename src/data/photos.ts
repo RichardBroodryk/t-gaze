@@ -148,4 +148,15 @@ export const coursePhotos: Record<string, Photo> = {
     credit: supplied,
     position: "center 55%",
   },
+  "pga-catalunya": {
+    src: "/photos/pga-catalunya.webp",
+    alt: "Aerial view of a PGA Catalunya green beside a lake, with pine-lined fairways",
+    credit: supplied,
+    position: "center 55%",
+  },
+  "pebble-beach": {
+    src: "/photos/pebble-beach.webp",
+    alt: "The 18th hole at Pebble Beach curving along Carmel Bay, with The Lodge behind",
+    credit: supplied,
+  },
 };
