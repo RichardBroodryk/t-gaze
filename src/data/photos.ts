@@ -108,4 +108,16 @@ export const coursePhotos: Record<string, Photo> = {
     credit: supplied,
     position: "center 60%",
   },
+  "celtic-manor": {
+    src: "/photos/celtic-manor.webp",
+    alt: "Golfers on a green at Celtic Manor, with the resort hotel and the Severn estuary behind",
+    credit: supplied,
+    position: "center 40%",
+  },
+  "heritage-golf-club": {
+    src: "/photos/heritage-golf-club.webp",
+    alt: "Aerial view of Heritage Golf Club's lakes and fairways by the lagoon at Bel Ombre",
+    credit: supplied,
+    position: "center 60%",
+  },
 };
