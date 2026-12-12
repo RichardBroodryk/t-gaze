@@ -207,4 +207,10 @@ export const coursePhotos: Record<string, Photo> = {
     alt: "Aerial view of Real Club Valderrama at sunset, with cork oaks, a lake and the clubhouse",
     credit: supplied,
   },
+  "ile-aux-cerfs": {
+    src: "/photos/ile-aux-cerfs.webp",
+    alt: "Aerial view of a green on Île aux Cerfs, between thick tropical trees and the turquoise lagoon",
+    credit: supplied,
+    position: "center 40%",
+  },
 };
