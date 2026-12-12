@@ -90,4 +90,22 @@ export const coursePhotos: Record<string, Photo> = {
     credit: supplied,
     position: "center 45%",
   },
+  barnbougle: {
+    src: "/photos/barnbougle.webp",
+    alt: "Aerial view of a Barnbougle fairway, the lodge and Bass Strait",
+    credit: supplied,
+    position: "center 35%",
+  },
+  "kauri-cliffs": {
+    src: "/photos/kauri-cliffs.webp",
+    alt: "A golfer putting below the lodge at Kauri Cliffs",
+    credit: supplied,
+    position: "center 40%",
+  },
+  "emirates-golf-club": {
+    src: "/photos/emirates-golf-club.webp",
+    alt: "The tent-shaped Majlis clubhouse at Emirates Golf Club with the Dubai Marina towers behind",
+    credit: supplied,
+    position: "center 60%",
+  },
 };
