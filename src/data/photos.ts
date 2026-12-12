@@ -186,4 +186,20 @@ export const coursePhotos: Record<string, Photo> = {
     credit: supplied,
     position: "center 40%",
   },
+  "cape-kidnappers": {
+    src: "/photos/cape-kidnappers.webp",
+    alt: "Cape Kidnappers fairways on cliff-top ridges above the Pacific at sunset",
+    credit: supplied,
+  },
+  "laguna-lang-co": {
+    src: "/photos/laguna-lang-co.webp",
+    alt: "A Laguna Lăng Cô hole between sandy waste areas, the bay and the jungle-covered hills",
+    credit: supplied,
+  },
+  "yas-links": {
+    src: "/photos/yas-links.webp",
+    alt: "Golfers on Yas Links by the water, with Abu Dhabi's round Aldar headquarters behind",
+    credit: supplied,
+    position: "center 55%",
+  },
 };
