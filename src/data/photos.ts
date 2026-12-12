@@ -202,4 +202,9 @@ export const coursePhotos: Record<string, Photo> = {
     credit: supplied,
     position: "center 55%",
   },
+  "valderrama": {
+    src: "/photos/valderrama.webp",
+    alt: "Aerial view of Real Club Valderrama at sunset, with cork oaks, a lake and the clubhouse",
+    credit: supplied,
+  },
 };
