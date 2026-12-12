@@ -1,5 +1,82 @@
 import type { Photo } from "./types";
 
-// Hero photos (Wikimedia Commons, CC BY / CC BY-SA / CC0 / public domain).
-// Credit, licence link and changes are shown on each page as the licences require.
-export const coursePhotos: Record<string, Photo> = {};
+// Hero photos. Wikimedia Commons photos (CC BY / CC BY-SA / CC0 / public domain)
+// show author, licence link and changes, as the licences require.
+// Photos without a sourceUrl/license were supplied to the site by its owner.
+const supplied = "Photo supplied to T-GAZE";
+
+export const coursePhotos: Record<string, Photo> = {
+  "monte-rei": {
+    src: "/photos/monte-rei.webp",
+    alt: "Aerial view of Monte Rei with a lake, the clubhouse and the eastern Algarve hills",
+    credit: supplied,
+  },
+  "tpc-sawgrass": {
+    src: "/photos/tpc-sawgrass.webp",
+    alt: "The TPC Sawgrass clubhouse above the 18th hole during THE PLAYERS Championship",
+    credit: supplied,
+    position: "center 30%",
+  },
+  fancourt: {
+    src: "/photos/fancourt.webp",
+    alt: "Fancourt clubhouse, a green by the water and the Outeniqua Mountains",
+    credit: supplied,
+    position: "center 60%",
+  },
+  "old-course-st-andrews": {
+    src: "/photos/old-course-st-andrews.webp",
+    alt: "The Swilcan Bridge and the R&A clubhouse on the Old Course, St Andrews",
+    credit: "Photo: Optograph / Wikimedia Commons",
+    sourceUrl: "https://commons.wikimedia.org/w/index.php?curid=21067710",
+    license: { name: "CC BY-SA 3.0", url: "https://creativecommons.org/licenses/by-sa/3.0/" },
+    modified: "resized",
+  },
+  "carnoustie": {
+    src: "/photos/carnoustie.webp",
+    alt: "The Barry Burn crossing Carnoustie's Championship Course",
+    credit: "Photo: JThomas / Wikimedia Commons",
+    sourceUrl: "https://commons.wikimedia.org/w/index.php?curid=122149423",
+    license: { name: "CC BY-SA 2.0", url: "https://creativecommons.org/licenses/by-sa/2.0/" },
+    modified: "resized",
+  },
+  "royal-troon": {
+    src: "/photos/royal-troon.webp",
+    alt: "Fairways of Royal Troon on the Ayrshire coast",
+    credit: "Photo: Billy McCrorie / Wikimedia Commons",
+    sourceUrl: "https://commons.wikimedia.org/w/index.php?curid=123240147",
+    license: { name: "CC BY-SA 2.0", url: "https://creativecommons.org/licenses/by-sa/2.0/" },
+    modified: "resized",
+  },
+  "royal-dornoch": {
+    src: "/photos/royal-dornoch.webp",
+    alt: "Golfers on a fairway at Royal Dornoch with yellow gorse",
+    credit: "Photo: Julian Paren / Wikimedia Commons",
+    sourceUrl: "https://commons.wikimedia.org/w/index.php?curid=157503098",
+    license: { name: "CC BY-SA 2.0", url: "https://creativecommons.org/licenses/by-sa/2.0/" },
+    modified: "resized",
+  },
+  "royal-portrush": {
+    src: "/photos/royal-portrush.webp",
+    alt: "The 5th hole at Royal Portrush above White Rocks beach",
+    credit: "Photo: Average Golfer / Wikimedia Commons",
+    sourceUrl: "https://commons.wikimedia.org/w/index.php?curid=80598177",
+    license: { name: "CC BY 3.0", url: "https://creativecommons.org/licenses/by/3.0/" },
+    modified: "resized",
+  },
+  "ballybunion": {
+    src: "/photos/ballybunion.webp",
+    alt: "Dunes and the beach beside Ballybunion's Old Course",
+    credit: "Photo: Bernard Gagnon / Wikimedia Commons",
+    sourceUrl: "https://commons.wikimedia.org/w/index.php?curid=49759047",
+    license: { name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" },
+    modified: "resized",
+  },
+  "adare-manor": {
+    src: "/photos/adare-manor.webp",
+    alt: "Adare Manor house seen from the golf course",
+    credit: "Photo: SullyShave / Wikimedia Commons",
+    sourceUrl: "https://commons.wikimedia.org/w/index.php?curid=130829528",
+    license: { name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" },
+    modified: "resized",
+  },
+};
