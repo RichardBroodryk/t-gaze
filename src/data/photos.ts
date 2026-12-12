@@ -131,4 +131,21 @@ export const coursePhotos: Record<string, Photo> = {
     alt: "Bunkered fairway and lake at Black Mountain, Hua Hin, with the clubhouse and hills behind",
     credit: supplied,
   },
+  "royal-birkdale": {
+    src: "/photos/royal-birkdale.webp",
+    alt: "Royal Birkdale's art-deco clubhouse above the dunes at sunset",
+    credit: supplied,
+  },
+  "royal-st-georges": {
+    src: "/photos/royal-st-georges.webp",
+    alt: "Thatched shelters beside a tee at Royal St George's at dawn",
+    credit: supplied,
+    position: "center 45%",
+  },
+  "quinta-do-lago-south": {
+    src: "/photos/quinta-do-lago-south.webp",
+    alt: "A Quinta do Lago fairway lined with umbrella pines, the lake and the Ria Formosa behind",
+    credit: supplied,
+    position: "center 55%",
+  },
 };
