@@ -159,4 +159,20 @@ export const coursePhotos: Record<string, Photo> = {
     alt: "The 18th hole at Pebble Beach curving along Carmel Bay, with The Lodge behind",
     credit: supplied,
   },
+  "pinehurst-no-2": {
+    src: "/photos/pinehurst-no-2.webp",
+    alt: "Aerial view of pine-lined fairways and sandy waste areas at Pinehurst",
+    credit: supplied,
+  },
+  "bandon-dunes": {
+    src: "/photos/bandon-dunes.webp",
+    alt: "Aerial view of Bandon Dunes fairways above the Pacific beach",
+    credit: supplied,
+  },
+  "kiawah-ocean-course": {
+    src: "/photos/kiawah-ocean-course.webp",
+    alt: "Aerial view of the Ocean Course clubhouse and holes along the Atlantic dunes at Kiawah Island",
+    credit: supplied,
+    position: "center 40%",
+  },
 };
