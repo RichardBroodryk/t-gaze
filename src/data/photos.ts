@@ -120,4 +120,15 @@ export const coursePhotos: Record<string, Photo> = {
     credit: supplied,
     position: "center 60%",
   },
+  "royal-county-down": {
+    src: "/photos/royal-county-down.webp",
+    alt: "Royal County Down's dunes and greens with the Slieve Donard Hotel and the Mountains of Mourne behind",
+    credit: supplied,
+    position: "center 40%",
+  },
+  "black-mountain-hua-hin": {
+    src: "/photos/black-mountain-hua-hin.webp",
+    alt: "Bunkered fairway and lake at Black Mountain, Hua Hin, with the clubhouse and hills behind",
+    credit: supplied,
+  },
 };
