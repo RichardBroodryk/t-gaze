@@ -175,4 +175,15 @@ export const coursePhotos: Record<string, Photo> = {
     credit: supplied,
     position: "center 40%",
   },
+  "pinnacle-point": {
+    src: "/photos/pinnacle-point.webp",
+    alt: "Aerial view of Pinnacle Point's clubhouse and greens on the cliffs above the Indian Ocean",
+    credit: supplied,
+  },
+  "leopard-creek": {
+    src: "/photos/leopard-creek.webp",
+    alt: "Waterbuck on a Leopard Creek fairway in front of the thatched clubhouse",
+    credit: supplied,
+    position: "center 40%",
+  },
 };
